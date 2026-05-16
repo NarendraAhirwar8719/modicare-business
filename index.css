@@ -1,0 +1,484 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #dae0e6;
+    overflow-x: hidden;
+}
+/* navbar */
+#navbar {
+    background: linear-gradient(90deg, black 0%, rgb(212, 142, 206) 50%, aqua 100%);
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.9rem 1rem;
+    
+}
+/*modicare logo*/
+#logo {
+    color: #f08804;
+    font-size: 1.6rem;
+    font-weight: 700;
+    text-decoration: none;
+    text-shadow: 1px 1px 2px rgba(25, 24, 24, 0.928);
+}
+
+.nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    text-decoration: none;
+    color: white;
+}
+/*anchor tags*/
+a {
+    color: white;
+    text-decoration: none;
+    padding: 0.55rem 0.85rem;
+    border-radius: 0.35rem;
+    transition: background-color 0.2s ease;
+}
+/*hover effects for anchor tags*/
+.nav-links a:hover {
+    background-color: #333;
+}
+
+#navbar a:hover {
+    background-color: #333;
+}
+/*search button*/
+#search-form {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    flex: 1;
+    min-width: 0;
+}
+
+#search-form input {
+    flex: 1;
+    min-width: 150px;
+    padding: 0.6rem 0.9rem;
+    border: 1px solid #ccc;
+    border-radius: 0.35rem;
+}
+
+#search-form button {
+    background-color: #f08804;
+    border: none;
+    color: white;
+    padding: 0.6rem 1rem;
+    border-radius: 0.35rem;
+    cursor: pointer;
+    white-space: nowrap;
+}
+/*images*/
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 1.25rem auto;
+}
+
+.page-content {
+    max-width: 1180px;
+    margin: 1.25rem auto;
+    padding: 0 1rem;
+    overflow-x: hidden;
+}
+
+/* Video Section Responsive */
+.video {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    margin: 2rem 0;
+}
+
+.video video {
+    width: 100%;
+    height: auto;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Typography */
+h3 {
+    font-size: clamp(1rem, 4vw, 1.8rem);
+    margin: 1rem 0 0.5rem 0;
+    color: #333;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+p {
+    font-size: clamp(0.9rem, 2vw, 1.1rem);
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    color: #444;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+ul {
+    font-size: clamp(0.9rem, 2vw, 1.05rem);
+    line-height: 1.8;
+    margin-left: 1.5rem;
+    margin-bottom: 1rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+section {
+    margin-bottom: 2rem;
+}
+
+/* Back/Navigation Buttons Responsive */
+.back {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin: 2rem 0;
+    flex-wrap: wrap;
+}
+
+.back button,
+.back a {
+    padding: 0.75rem 1.5rem;
+    font-size: clamp(0.9rem, 3vw, 1rem);
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.back button {
+    background-color: #f08804;
+    border: none;
+    color: white;
+}
+
+.back button:hover {
+    background-color: #e07803;
+    transform: scale(1.05);
+}
+
+.back button a {
+    color: white;
+    text-decoration: none;
+}
+
+.back .previous {
+    background-color: #333;
+    color: white;
+    border-radius: 50%;
+    width: 3rem;
+    height: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    text-decoration: none;
+}
+
+.back .previous:hover {
+    background-color: #555;
+}
+
+.gift {
+    background: linear-gradient(90deg, skyblue 0%, pink 100%);
+    padding: 1.25rem;
+    border: 2px solid black;
+    border-radius: 0.75rem;
+    text-align: center;
+    margin-top: 1.5rem;
+}
+
+.gift h1 {
+    margin-bottom: 0.75rem;
+    font-size: 1.4rem;
+}
+
+.Footer {
+    background-color: #4b4848;
+    color: aliceblue;
+    padding: 1.5rem 1rem;
+}
+
+.Footer h2 {
+    margin-bottom: 1rem;
+    font-size: 1.35rem;
+}
+
+#box1 {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.75rem;
+    padding: 0;
+}
+
+#box1 li {
+    background-color: rgba(255, 255, 255, 0.08);
+    padding: 0.75rem 0.85rem;
+    border-radius: 0.45rem;
+}
+
+#box1 li:hover {
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+@media (max-width: 900px) {
+    .image-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #box1 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .video {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    }
+
+    .page-content {
+        padding: 0 0.75rem;
+    }
+}
+
+/* Tablet Specific - 768px and below */
+@media (max-width: 768px) {
+    .video {
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
+
+    #navbar {
+        gap: 0.75rem;
+        padding: 0.85rem 0.75rem;
+    }
+
+    .nav-links {
+        gap: 0.6rem;
+    }
+
+    .back {
+        gap: 1rem;
+    }
+
+    #search-form input {
+        min-width: 120px;
+    }
+
+    .page-content {
+        padding: 0 0.75rem;
+    }
+}
+
+@media (max-width: 680px) {
+    body {
+        overflow-x: hidden;
+    }
+
+    #navbar {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+        gap: 0.75rem;
+        padding: 0.75rem 0.5rem;
+    }
+
+    #logo {
+        width: 100%;
+/* Mobile Specific - 480px and below */
+
+}
+    .nav-links {
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .nav-links a {
+        width: 100%;
+        display: block;
+        padding: 0.6rem 0.5rem;
+    }
+
+    #search-form {
+        flex-direction: column;
+        width: 100%;
+        gap: 0.5rem;
+    }
+
+    #search-form input {
+        width: 100%;
+        min-width: unset;
+    }
+
+    #search-form button {
+        width: 100%;
+    }
+
+    .page-content {
+        padding: 0 0.5rem;
+        margin: 1rem auto;
+    }
+
+    #box1 {
+        grid-template-columns: 1fr;
+    }
+
+    .video {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        margin: 1.5rem 0;
+    }
+
+    .back {
+        flex-direction: column-reverse;
+        gap: 0.75rem;
+    }
+
+    .back button,
+    .back a {
+        width: 100%;
+        text-align: center;
+        padding: 0.75rem 1rem;
+    }
+
+    .back .previous {
+        width: 100%;
+        border-radius: 0.5rem;
+        height: auto;
+    }
+
+    h3 {
+        margin-top: 1.5rem;
+        font-size: clamp(1rem, 4vw, 1.3rem);
+    }
+
+    p {
+        font-size: clamp(0.9rem, 2vw, 1rem);
+    }
+
+    ul {
+        margin-left: 1.2rem;
+        font-size: clamp(0.9rem, 2vw, 1rem);
+        padding-right: 0.5rem;
+    }
+}
+
+/* Mobile Specific - 420px and below */
+@media (max-width: 420px) {
+    body {
+        overflow-x: hidden;
+        font-size: 14px;
+    }
+
+    #logo {
+        font-size: 1.2rem;
+    }
+
+    .gift {
+        padding: 1rem;
+    }
+
+    .page-content {
+        margin: 0.75rem auto;
+        padding: 0 0.5rem;
+    }
+
+    #navbar {
+        gap: 0.4rem;
+        padding: 0.6rem 0.4rem;
+    }
+
+    .nav-links {
+        gap: 0.3rem;
+        flex-direction: column;
+    }
+
+    .nav-links a {
+        padding: 0.5rem 0.4rem;
+        font-size: 0.85rem;
+        width: 100%;
+    }
+
+    #search-form {
+        width: 100%;
+        padding: 0;
+    }
+
+    #search-form input {
+        padding: 0.5rem 0.6rem;
+        font-size: 0.85rem;
+        width: 100%;
+    }
+
+    #search-form button {
+        padding: 0.5rem 0.7rem;
+        font-size: 0.85rem;
+        width: 100%;
+    }
+
+    .video {
+        gap: 0.75rem;
+        margin: 1rem 0;
+    }
+
+    .back button,
+    .back a {
+        padding: 0.6rem 1rem;
+        font-size: 0.9rem;
+        width: 100%;
+    }
+
+    h3 {
+        margin-top: 1rem;
+        margin-bottom: 0.5rem;
+        font-size: 1.1rem;
+    }
+
+    p {
+        font-size: 0.9rem;
+        margin-bottom: 0.75rem;
+    }
+
+    ul {
+        margin-left: 1rem;
+        font-size: 0.9rem;
+        padding-right: 0.3rem;
+    }
+
+    .Footer h2 {
+        font-size: 1.1rem;
+        margin-bottom: 0.75rem;
+    }
+
+    #box1 {
+        gap: 0.5rem;
+    }
+
+    #box1 li {
+        padding: 0.6rem 0.6rem;
+        font-size: 0.85rem;
+    }
+
+    section {
+        margin-bottom: 1.5rem;
+    }
+
+    br {
+        display: none;
+    }
+}
